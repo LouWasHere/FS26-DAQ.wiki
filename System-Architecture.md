@@ -470,6 +470,7 @@ FT550_FRAME_WHEEL_SPEEDS        // 0x14080603
 - [CAN_INTEGRATION.md](CAN_INTEGRATION.md) - CAN system architecture
 - [CAN_QUICK_REFERENCE.md](CAN_QUICK_REFERENCE.md) - FT550 protocol & multipliers
 - [GPIO_SPI_HARDWARE.md](GPIO_SPI_HARDWARE.md) - Low-level hardware drivers
+. [PIN_ALLOCATION.md](PIN_ALLOCATION.md) - Pin allocation for the Pico
 
 ### External References
 - **Raspberry Pi Pico Datasheet** - ARM Cortex-M0+ specs, peripherals
@@ -477,19 +478,6 @@ FT550_FRAME_WHEEL_SPEEDS        // 0x14080603
 - **MCP2515 Datasheet** - CAN controller specifications
 - **NMEA 0183 Standard** - GPS sentence format
 - **FT550 ECU Documentation** - CAN frame definitions
-
----
-
-## Future Enhancement Ideas
-
-1. **Dual CAN Buses** - Support secondary CAN bus for more ECU data
-2. **Time Synchronization** - Use GPS time for absolute timestamps
-3. **Data Logging** - Store telemetry to flash memory
-4. **Wireless Configuration** - Update parameters via LoRa downlink
-5. **Redundant Systems** - Failover if GPS or CAN data unavailable
-6. **Compression** - Compress telemetry packet for LoRa efficiency
-7. **Extended Sensors** - Add accelerometer, barometer, voltage monitoring
-8. **Real-Time Data** - Reduce latency with higher broadcast rate
 
 ---
 
