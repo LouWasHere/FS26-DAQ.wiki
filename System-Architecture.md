@@ -8,7 +8,8 @@
 3. **[CAN_INTEGRATION.md](CAN_INTEGRATION.md)** - FT550 ECU data (8 frame types, 32 sensors)
 4. **[CAN_QUICK_REFERENCE.md](CAN_QUICK_REFERENCE.md)** - FT550 decoder API & multipliers
 5. **[GPIO_SPI_HARDWARE.md](GPIO_SPI_HARDWARE.md)** - Low-level GPIO & SPI drivers
-6. **This file** - System overview & architecture
+6. **[PIN_ALLOCATION.md](PIN_ALLOCATION.md)** - Pin allocation for the Pico
+7. **This file** - System overview & architecture
 
 ---
 
