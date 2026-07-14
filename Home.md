@@ -6,8 +6,8 @@ The current firmware combines GPS positioning, CAN telemetry from the FT550 ECU,
 ## Wiki Map
 
 - [System Architecture](Architecture)
-- [Telemetry Flow](Telemetry Flow)
-- [Hardware Construction](Hardware Construction)
+- [Telemetry Flow](Telemetry-Flow)
+- [Hardware Construction](Hardware-Construction)
 - [Build and Deploy](Build-and-Deploy)
 
 ## What the firmware does
