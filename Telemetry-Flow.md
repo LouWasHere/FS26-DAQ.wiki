@@ -20,11 +20,11 @@ The GPS module also applies simple filtering:
 - discard low-quality fixes when HDOP is too high
 - suppress coordinate drift while the vehicle is stationary
 
-## CAN / FT550
+## CAN / FT550 / M84
 
 `can_init()` configures the MCP2515 for 1 Mbps extended CAN traffic.
 
-The live handler currently assembles received frames into a block, searches for the MoTeC/FT550 magic number, and extracts selected values such as:
+The live handler currently assembles received frames into a block, searches for the MoTeC M84 magic number, and extracts selected values such as:
 
 - TPS
 - RPM
@@ -33,7 +33,7 @@ The live handler currently assembles received frames into a block, searches for 
 - battery voltage
 - MAP
 
-The decoder library in `ft550_decoder.c` supports the full FT550 frame map and can be used for more direct per-frame parsing.
+Alternatively, the decoder library in `ft550_decoder.c` supports the full FT550 frame map and can be used for more direct per-frame parsing.
 
 ## LoRa packet
 
