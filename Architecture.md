@@ -27,16 +27,10 @@ flowchart TB
 
 	Core1 -->|Packed telemetry packet| LR1121[LR1121 radio]
 	LR1121 -->|LoRa RF uplink| Air((RF link))
-
-	subgraph Receiver[Offboard receiver / base station]
-		RxRadio[LoRa receiver or gateway]
-		Decode[Packet decoder / telemetry bridge]
-		UI[Dashboard, logger, or monitoring app]
-		Storage[(Optional storage / analysis)]
-	end
-
-	Air --> RxRadio --> Decode --> UI
-	Decode --> Storage
+	Air --> RxRadio[LoRa receiver or gateway]
+	RxRadio --> Decode[Packet decoder / telemetry bridge]
+	Decode --> UI[Dashboard, logger, or monitoring app]
+	UI --> Storage[(Optional storage / analysis)]
 ```
 
 ## Core responsibilities
