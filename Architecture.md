@@ -12,10 +12,10 @@ flowchart TB
 		MCP2515[MCP2515 CAN controller]
 
 		subgraph Pico[Raspberry Pi Pico 2]
-			Core0[Core 0\nGPS + CAN ingest]
-			Shared[Thread-safe shared telemetry\nGPS/CAN snapshots]
-			Core1[Core 1\nLR1121 LoRa TX]
-			Dash[Local dash CAN frames\n0x600-0x603]
+			Core0[Core 0 GPS + CAN ingest]
+			Shared[Thread-safe shared telemetry GPS/CAN snapshots]
+			Core1[Core 1 LR1121 LoRa TX]
+			Dash[Local dash CAN frames 0x600-0x603]
 		end
 
 		GPSHW -->|NMEA| Core0
