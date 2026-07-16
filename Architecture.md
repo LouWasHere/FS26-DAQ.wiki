@@ -5,7 +5,7 @@ The firmware is organized around two cooperative cores on the Raspberry Pi Pico 
 ## Comprehensive system view
 
 ```mermaid
-flowchart LR
+flowchart TB
 	subgraph Vehicle[On-vehicle DAQ node]
 		GPSHW[GPS receiver on uart0]
 		CANHW[FT550 ECU / CAN bus]
