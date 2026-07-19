@@ -8,7 +8,7 @@ This page describes the live telemetry path through the firmware.
 
 - 5 Hz update rate
 - selected NMEA output sentences
-- 57600 baud for normal operation
+- 57600 baud for normal operation (and falls back to 9600 if fails. Usually fails. Probably remove this.)
 
 `gps_process()` buffers incoming NMEA characters, verifies the checksum, and parses:
 
