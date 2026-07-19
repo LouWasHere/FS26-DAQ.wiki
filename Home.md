@@ -16,7 +16,7 @@ For information about the receiver that picks up the data this system emits, ple
 - Core 0 handles GPS UART processing and CAN reception.
 - Core 1 handles LoRa transmission.
 - GPS data is parsed from NMEA sentences, filtered, and shared safely across cores.
-- CAN data is collected from the FT550 stream and merged into the transmitted telemetry.
+- CAN data is collected from the ECU stream and merged into the transmitted telemetry.
 
 ## Where to start in the code
 
