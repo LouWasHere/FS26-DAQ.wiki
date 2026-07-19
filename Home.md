@@ -2,6 +2,7 @@
 
 FS26-DAQ is a dual-core telemetry data-acquisition system for the FS26 Leeds Gryphons platform.
 The current firmware combines GPS positioning, CAN telemetry from the FT550 ECU, and LoRa broadcast on the LR1121 radio.
+For information about the receiver that picks up the data this system emits, please see the RCV repository wiki [here](https://github.com/FS26-RCV/wiki/Home)
 
 ## Wiki Map
 
