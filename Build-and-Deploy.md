@@ -4,24 +4,11 @@
 
 The project is built with the Raspberry Pi Pico SDK and targets `PICO_BOARD=pico2`.
 The generated build artifacts are stored in `build/`.
-
-## Build
-
-The workspace already defines a VS Code build task named `Compile Project`, which runs Ninja against the `build` directory.
-
-If you want to build manually, the equivalent command is:
-
-```bash
-ninja -C build
-```
+I recommend working in VSCode with the Pico extension as it handles the Pico SDK for you.
 
 ## Flash / run
 
-The workspace also includes task entries for deployment:
-
-- `Run Project` uses `picotool load` with the current ELF
-- `Flash` uses OpenOCD to program the board
-- `Rescue Reset` and `RISC-V Reset (RP2350)` are recovery helpers
+If using VSCode with the Pico extension, flashing the board is as easy as pressing "Run" in the bottom-right once the Pico has been connected in write-enable mode. One of my goals for 27 would personally be over-the-air updates so we didn't have to connect directly to the DAQ all the time but that's for a future steward.
 
 ## Useful notes
 
