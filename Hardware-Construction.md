@@ -88,6 +88,8 @@ So the codebase currently supports both:
 - the FT550 frame decoder as a reusable library
 - the M84 burst decoder as the live CAN path
 
+To inevitably re-enable the FT550Lite, simply comment out the M84 decoding block (will be marked in comments) and replace with the FT550 decoder function. You'll see what I mean.
+
 ## Practical notes
 
 - GPS uses a separate UART, so it does not share pins with the radio or CAN bus.
