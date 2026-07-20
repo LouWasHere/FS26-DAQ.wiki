@@ -24,3 +24,10 @@ For information about the receiver that picks up the data this system emits, ple
 - [`gps.c`](../gps.c) implements GPS setup, parsing, and filtering.
 - [`can_handler.c`](../can_handler.c) handles MCP2515 reception and sensor extraction.
 - [`lr1121_tx.c`](../lr1121_tx.c) implements LR1121 TX-only operation.
+
+## Additional Sofware
+
+- MoTeC M84 Software can be found [here](https://moteconline.motec.com.au/ResourceDownload/DownloadPayload?ResourceTypeName=Software&ResourceName=M84ECUManagerRelease&Version=01.20.00.A2).
+- FuelTech FT550LITE Software can be found [here](https://files.fueltech.net/software/ftmanager.zip).
+- WinStar SmartDisplay GUI builder is a bit trickier - you need to fill in the form [here](https://www.winstar.com.tw/GUIBuilder/sign.html) and download from the provided link. Then, you can open the existing project or make a new one (for our display select 3.5" GPIO display with Custom CAN).
+
