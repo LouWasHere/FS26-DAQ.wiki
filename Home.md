@@ -10,6 +10,7 @@ For information about the receiver that picks up the data this system emits, ple
 - [Telemetry Flow](Telemetry-Flow)
 - [Hardware Construction](Hardware-Construction)
 - [Build and Deploy](Build-and-Deploy)
+- [Screen Programming Quick Start](Screen-Programming-Quick-Start)
 
 ## What the firmware does
 
