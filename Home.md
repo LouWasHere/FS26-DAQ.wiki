@@ -24,7 +24,7 @@ For information about the receiver that picks up the data this system emits, ple
 - [`gps.c`](../gps.c) implements GPS setup, parsing, and filtering.
 - [`can_handler.c`](../can_handler.c) handles MCP2515 reception and sensor extraction.
 - [`lr1121_tx.c`](../lr1121_tx.c) implements LR1121 TX-only operation.
-- [FS26_Ryland](https://github.com/LouWasHere/FS26-DAQ/tree/main/FS26_Ryland) folder contains the WinStar SmartDisplay builder files.
+- [`FS26_Ryland`](https://github.com/LouWasHere/FS26-DAQ/tree/main/FS26_Ryland) folder contains the WinStar SmartDisplay builder files.
 
 ## Additional Sofware
 
