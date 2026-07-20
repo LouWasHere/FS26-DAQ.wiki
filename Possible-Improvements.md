@@ -22,6 +22,6 @@ Self-explanatory. The code is still in there for pity's sake. Have a go, if you 
 
 This one's a bit of a tricky one. I found during FS26 that when sitting in the grandstands or on the grassy knoll, I only got signal for the closest half of the Sprint/Endurance course to myself. Occasional packets found their way to me from the other end but this was rare. I obviously didn't have the time or ability to improve this at Competition so the task falls to you! Change the aerials, move them or whatever you want to try, just see if you can improve the range. Typical motorsport telemetry has multiple receivers positioned around the track to solve this problem but I believe with such a small course (relative to Silverstone in its entirety) I believe we should be able to get full coverage with just one.
 
---
+---
 
 That's all, folks! Best of luck!
