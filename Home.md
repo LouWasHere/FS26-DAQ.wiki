@@ -20,10 +20,10 @@ For information about the receiver that picks up the data this system emits, ple
 
 ## Where to start in the code
 
-- [`FS26-DAQ.c`](../FS26-DAQ.c) contains the main dual-core control flow.
-- [`gps.c`](../gps.c) implements GPS setup, parsing, and filtering.
-- [`can_handler.c`](../can_handler.c) handles MCP2515 reception and sensor extraction.
-- [`lr1121_tx.c`](../lr1121_tx.c) implements LR1121 TX-only operation.
+- [`FS26-DAQ.c`](../blob/main/FS26-DAQ.c) contains the main dual-core control flow.
+- [`gps.c`](../blob/main/gps.c) implements GPS setup, parsing, and filtering.
+- [`can_handler.c`](../blob/main/can_handler.c) handles MCP2515 reception and sensor extraction.
+- [`lr1121_tx.c`](../blob/main/lr1121_tx.c) implements LR1121 TX-only operation.
 - [`FS26_Ryland`](https://github.com/LouWasHere/FS26-DAQ/tree/main/FS26_Ryland) folder contains the WinStar SmartDisplay builder files.
 
 ## Additional Sofware
