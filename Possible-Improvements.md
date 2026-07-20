@@ -4,11 +4,11 @@ If you're here, it's because you've been pointed this way looking for how to imp
 
 ## Design PCB and Housing for RCV Pico+Radio
 
-- I never got around to designing and soldering a PCB together that mounts the receiver Pico to a Core1121-HF module permanently. Currently this is a breadboard-housed hodgepodge. My goal for this would be to design a PCB that houses them, as well as 3D print a watertight case that has two ports into it; micro-usb for Pico connection, and an aerial port so that the aerial/aerial cable can be screwed into it. You could also mount the receiver aerial to this box and have it all as one unit but that's up to you.
+I never got around to designing and soldering a PCB together that mounts the receiver Pico to a Core1121-HF module permanently. Currently this is a breadboard-housed hodgepodge. My goal for this would be to design a PCB that houses them, as well as 3D print a watertight case that has two ports into it; micro-usb for Pico connection, and an aerial port so that the aerial/aerial cable can be screwed into it. You could also mount the receiver aerial to this box and have it all as one unit but that's up to you.
 
 ## Improved Housing for DAQ On-Vehicle
 
-- I'm awful at CAD, so the DAQ box is a bit shoddy. I'd want an improved one that also features more simplified connectivity whilst also slimming the profile down. You could also amend the PCB to remove the now-redundant parts (the 40-pin connector, namely). This would ideally also just have ports for screwing in the GPS and 2.4GHz antennae so as to minimize the number of tiny cables hanging out of the damn thing. The screw terminals were also a bit of a pain this year so any solution to that would be welcome. Oh and finally, I'd re-make the 12-24V to 5V buck converter board since the existing one experienced a catastrophic failure and had to be amended, as well as figuring out a better way to mount it than double-sided tape.
+I'm awful at CAD, so the DAQ box is a bit shoddy. I'd want an improved one that also features more simplified connectivity whilst also slimming the profile down. You could also amend the PCB to remove the now-redundant parts (the 40-pin connector, namely). This would ideally also just have ports for screwing in the GPS and 2.4GHz antennae so as to minimize the number of tiny cables hanging out of the damn thing. The screw terminals were also a bit of a pain this year so any solution to that would be welcome. Oh and finally, I'd re-make the 12-24V to 5V buck converter board since the existing one experienced a catastrophic failure and had to be amended, as well as figuring out a better way to mount it than double-sided tape.
 
 ## Over-The-Air Updates for On-Vehicle Pico
 
